@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meta-extractor"
+version = "0.1.0"
+description = "Exhaustive Meta Marketing API extraction agent"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.32.0",
+    "python-dotenv>=1.0.1",
+    "tenacity>=9.0.0",
+    "click>=8.1.7",
+]
+
+[project.scripts]
+meta-extract = "meta_extractor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
